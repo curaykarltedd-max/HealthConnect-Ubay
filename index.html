@@ -1,0 +1,1492 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#087f63">
+<meta name="description" content="HealthConnect PH — Your health, connected. Discover health information and healthcare services in one convenient app.">
+
+<title>HealthConnect PH | Your Health, Connected</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --green: #087f63;
+    --green-dark: #05634c;
+    --green-deep: #064b3a;
+    --green-light: #e7f5ed;
+    --green-pale: #f2faf5;
+    --mint: #bcebd2;
+    --text: #163d30;
+    --muted: #71847a;
+    --white: #ffffff;
+    --border: #e4eee7;
+    --shadow: 0 20px 60px rgba(12, 83, 59, 0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    color: var(--text);
+    background: #fbfdfb;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+}
+
+.container {
+    width: min(1120px, calc(100% - 40px));
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(251, 253, 251, 0.88);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(8, 127, 99, 0.08);
+}
+
+.navbar {
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #0b9673, #05644b);
+    color: white;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 7px 16px rgba(8, 127, 99, 0.2);
+}
+
+.brand-icon svg {
+    width: 25px;
+    height: 25px;
+}
+
+.brand-name {
+    font-family: "Manrope", sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: -0.6px;
+}
+
+.brand-name span {
+    color: var(--green);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+    color: #65786e;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--green);
+}
+
+.nav-download {
+    background: var(--green);
+    color: white !important;
+    padding: 12px 18px;
+    border-radius: 12px;
+    box-shadow: 0 5px 14px rgba(8, 127, 99, 0.15);
+}
+
+/* HERO */
+
+.hero {
+    position: relative;
+    padding: 85px 0 90px;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(184, 235, 207, 0.35), transparent 32%),
+        linear-gradient(180deg, #f7fcf8 0%, #fbfdfb 100%);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 460px;
+    height: 460px;
+    border: 1px solid rgba(8, 127, 99, 0.08);
+    border-radius: 50%;
+    right: -150px;
+    top: -170px;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 330px;
+    height: 330px;
+    border: 1px solid rgba(8, 127, 99, 0.07);
+    border-radius: 50%;
+    right: -85px;
+    top: -105px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 65px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content {
+    animation: slideUp 0.8s ease both;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    background: #e8f5ec;
+    color: var(--green);
+    padding: 10px 15px;
+    border-radius: 40px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    margin-bottom: 25px;
+}
+
+.eyebrow-dot {
+    width: 7px;
+    height: 7px;
+    background: #22a879;
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px rgba(34, 168, 121, 0.12);
+}
+
+.hero h1 {
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(42px, 5.5vw, 68px);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -3.2px;
+    margin-bottom: 24px;
+}
+
+.hero h1 .highlight {
+    color: var(--green);
+    position: relative;
+    white-space: nowrap;
+}
+
+.hero-description {
+    max-width: 480px;
+    color: #71847a;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 32px;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: linear-gradient(135deg, #0a8b6a, #05644b);
+    color: white;
+    padding: 17px 23px;
+    border-radius: 14px;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 10px 24px rgba(8, 127, 99, 0.22);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.primary-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(8, 127, 99, 0.28);
+}
+
+.primary-button svg {
+    width: 19px;
+    height: 19px;
+}
+
+.secondary-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--green);
+    font-size: 14px;
+    font-weight: 700;
+    padding: 14px 5px;
+}
+
+.secondary-button svg {
+    width: 17px;
+    height: 17px;
+    transition: transform 0.2s;
+}
+
+.secondary-button:hover svg {
+    transform: translateY(3px);
+}
+
+.hero-note {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #87968c;
+    font-size: 12px;
+    margin-top: 22px;
+}
+
+.hero-note svg {
+    width: 16px;
+    height: 16px;
+    color: var(--green);
+}
+
+/* APP PREVIEW */
+
+.hero-visual {
+    min-height: 430px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 1s ease both;
+}
+
+.orbit {
+    position: absolute;
+    width: 410px;
+    height: 410px;
+    border: 1px solid rgba(8, 127, 99, 0.1);
+    border-radius: 50%;
+}
+
+.orbit::before,
+.orbit::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(8, 127, 99, 0.08);
+    border-radius: 50%;
+}
+
+.orbit::before {
+    inset: 35px;
+}
+
+.orbit::after {
+    inset: 75px;
+}
+
+.preview-phone {
+    width: 245px;
+    min-height: 405px;
+    background: white;
+    border: 7px solid #173d30;
+    border-radius: 36px;
+    padding: 17px 15px;
+    position: relative;
+    z-index: 2;
+    box-shadow:
+        0 35px 70px rgba(12, 72, 52, 0.18),
+        0 0 0 1px rgba(255,255,255,0.8);
+    transform: rotate(-3deg);
+}
+
+.phone-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9px;
+    font-weight: 800;
+    color: #244d3c;
+    margin-bottom: 17px;
+}
+
+.phone-brand {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.phone-brand-mark {
+    width: 20px;
+    height: 20px;
+    background: var(--green);
+    border-radius: 6px;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 15px;
+}
+
+.phone-greeting {
+    font-size: 10px;
+    color: #7b8b81;
+    margin-bottom: 5px;
+}
+
+.phone-title {
+    font-family: "Manrope", sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 13px;
+}
+
+.phone-search {
+    background: #f2f7f3;
+    border: 1px solid #e8f0e9;
+    border-radius: 9px;
+    padding: 10px;
+    color: #9aa99f;
+    font-size: 9px;
+    margin-bottom: 13px;
+}
+
+.phone-emergency {
+    background: linear-gradient(135deg, #0b8c69, #05634b);
+    color: white;
+    padding: 13px;
+    border-radius: 12px;
+    margin-bottom: 13px;
+}
+
+.phone-emergency small {
+    font-size: 8px;
+    opacity: 0.8;
+}
+
+.phone-emergency strong {
+    display: block;
+    font-size: 12px;
+    margin: 5px 0;
+}
+
+.phone-emergency span {
+    font-size: 8px;
+    opacity: 0.85;
+}
+
+.phone-section-title {
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 9px;
+}
+
+.phone-tiles {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.phone-tile {
+    background: #f3f8f4;
+    border: 1px solid #e8f0e9;
+    border-radius: 10px;
+    padding: 11px 8px;
+    font-size: 9px;
+    font-weight: 700;
+    color: #345b47;
+}
+
+.phone-tile span {
+    display: block;
+    font-size: 17px;
+    margin-bottom: 7px;
+    color: var(--green);
+}
+
+.phone-bottom {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid #edf2ee;
+    margin-top: 17px;
+    padding-top: 12px;
+    color: #9aaba0;
+    font-size: 8px;
+}
+
+.phone-bottom .active {
+    color: var(--green);
+    font-weight: 800;
+}
+
+/* FLOATING CARDS */
+
+.floating-card {
+    position: absolute;
+    z-index: 3;
+    background: white;
+    border: 1px solid rgba(8, 127, 99, 0.08);
+    border-radius: 17px;
+    padding: 14px 16px;
+    box-shadow: 0 15px 35px rgba(20, 80, 56, 0.12);
+    animation: float 4s ease-in-out infinite;
+}
+
+.floating-card.top {
+    top: 42px;
+    right: 0;
+}
+
+.floating-card.bottom {
+    bottom: 35px;
+    left: -8px;
+    animation-delay: -2s;
+}
+
+.float-icon {
+    width: 34px;
+    height: 34px;
+    background: var(--green-light);
+    color: var(--green);
+    border-radius: 11px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 9px;
+}
+
+.float-icon svg {
+    width: 18px;
+    height: 18px;
+}
+
+.floating-card strong {
+    display: block;
+    font-size: 11px;
+    margin-bottom: 4px;
+}
+
+.floating-card small {
+    color: #87968c;
+    font-size: 9px;
+}
+
+/* TRUST STRIP */
+
+.trust-strip {
+    background: white;
+    border-top: 1px solid #edf3ee;
+    border-bottom: 1px solid #edf3ee;
+    padding: 24px 0;
+}
+
+.trust-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.trust-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #6e8175;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.trust-item svg {
+    width: 18px;
+    height: 18px;
+    color: var(--green);
+}
+
+/* FEATURES */
+
+.features-section {
+    padding: 100px 0;
+    background: #fbfdfb;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 620px;
+    margin: 0 auto 55px;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+    margin-bottom: 17px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.feature-card {
+    background: white;
+    border: 1px solid #e7efe8;
+    border-radius: 22px;
+    padding: 28px;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    border-color: #c8e4d2;
+    box-shadow: 0 18px 40px rgba(12, 83, 59, 0.07);
+}
+
+.feature-icon {
+    width: 51px;
+    height: 51px;
+    background: linear-gradient(135deg, #e8f7ee, #d9f0e2);
+    color: var(--green);
+    border-radius: 16px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 22px;
+}
+
+.feature-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.feature-card h3 {
+    font-family: "Manrope", sans-serif;
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 11px;
+}
+
+.feature-card p {
+    color: #7b8c81;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* OFFLINE */
+
+.offline-section {
+    padding: 0 0 100px;
+}
+
+.offline-panel {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #075d46, #087f63 65%, #0b9972);
+    color: white;
+    border-radius: 30px;
+    padding: 55px;
+    display: grid;
+    grid-template-columns: 1fr 0.7fr;
+    align-items: center;
+    gap: 35px;
+}
+
+.offline-panel::before {
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 50%;
+    right: -120px;
+    top: -170px;
+}
+
+.offline-panel::after {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 50%;
+    right: -60px;
+    top: -110px;
+}
+
+.offline-content {
+    position: relative;
+    z-index: 1;
+}
+
+.offline-content .section-label {
+    color: #b9efd1;
+}
+
+.offline-content h2 {
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(27px, 3.5vw, 40px);
+    font-weight: 800;
+    letter-spacing: -1.3px;
+    line-height: 1.2;
+    margin-bottom: 17px;
+}
+
+.offline-content p {
+    color: rgba(255,255,255,0.76);
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 480px;
+}
+
+.offline-visual {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.offline-circle {
+    width: 150px;
+    height: 150px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    backdrop-filter: blur(10px);
+}
+
+.offline-circle svg {
+    width: 65px;
+    height: 65px;
+    color: #d0f5df;
+}
+
+/* DOWNLOAD */
+
+.download-section {
+    padding: 20px 0 100px;
+}
+
+.download-box {
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+}
+
+.download-box h2 {
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(30px, 4vw, 45px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    margin-bottom: 17px;
+}
+
+.download-box p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 530px;
+    margin: 0 auto 28px;
+}
+
+.download-box .primary-button {
+    margin-bottom: 17px;
+}
+
+.download-caption {
+    color: #91a096;
+    font-size: 11px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #f1f8f3;
+    border-top: 1px solid #e3eee6;
+    padding: 30px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-brand .brand-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 11px;
+}
+
+.footer-brand .brand-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+.footer-brand .brand-name {
+    font-size: 14px;
+}
+
+.footer-copy {
+    color: #85958a;
+    font-size: 11px;
+    line-height: 1.7;
+    text-align: right;
+}
+
+/* ANIMATIONS */
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-9px);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-note {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        min-height: 420px;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .offline-panel {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 40px 30px;
+    }
+
+    .offline-content p {
+        margin: auto;
+    }
+
+    .offline-visual {
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 560px) {
+    .navbar {
+        height: 68px;
+    }
+
+    .brand-name {
+        font-size: 16px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a:not(.nav-download) {
+        display: none;
+    }
+
+    .nav-download {
+        padding: 10px 13px;
+        font-size: 12px !important;
+    }
+
+    .hero {
+        padding: 55px 0 60px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+        letter-spacing: -2px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-visual {
+        min-height: 390px;
+    }
+
+    .orbit {
+        width: 330px;
+        height: 330px;
+    }
+
+    .preview-phone {
+        width: 225px;
+        min-height: 385px;
+    }
+
+    .floating-card.top {
+        right: -3px;
+        top: 15px;
+    }
+
+    .floating-card.bottom {
+        left: -3px;
+        bottom: 15px;
+    }
+
+    .features-section {
+        padding: 75px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card {
+        padding: 24px;
+    }
+
+    .offline-section {
+        padding-bottom: 75px;
+    }
+
+    .offline-panel {
+        border-radius: 24px;
+        padding: 35px 23px;
+    }
+
+    .download-section {
+        padding-bottom: 75px;
+    }
+
+    .footer-content {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .footer-copy {
+        text-align: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+    <div class="container navbar">
+
+        <a href="#" class="brand">
+            <div class="brand-icon">
+                <svg viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2.8"
+                     stroke-linecap="round">
+                    <path d="M12 4v16M4 12h16"/>
+                </svg>
+            </div>
+
+            <div class="brand-name">
+                HealthConnect <span>PH</span>
+            </div>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#download" class="nav-download">Download App</a>
+        </nav>
+
+    </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                <span class="eyebrow-dot"></span>
+                YOUR HEALTH, CONNECTED
+            </div>
+
+            <h1>
+                Better health<br>
+                starts <span class="highlight">here.</span>
+            </h1>
+
+            <p class="hero-description">
+                Your community health guide. Discover helpful
+                health information, explore healthcare resources,
+                and find nearby care with HealthConnect PH.
+            </p>
+
+            <div class="hero-actions">
+
+                <a class="primary-button"
+                   href="https://drive.google.com/uc?export=download&id=1Svxr1-ccTPkA3Wkp3RxvtzMrslgWcfgA">
+
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="2"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                        <path d="m7 10 5 5 5-5"/>
+                        <path d="M12 15V3"/>
+                    </svg>
+
+                    Download for Android
+                </a>
+
+                <a class="secondary-button" href="#features">
+                    Explore features
+
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="2"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 5v14M19 12l-7 7-7-7"/>
+                    </svg>
+                </a>
+
+            </div>
+
+            <div class="hero-note">
+                <svg viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
+                    <path d="m9 12 2 2 4-4"/>
+                </svg>
+
+                Health information at your fingertips
+            </div>
+
+        </div>
+
+        <!-- APP PREVIEW -->
+
+        <div class="hero-visual">
+
+            <div class="orbit"></div>
+
+            <div class="preview-phone">
+
+                <div class="phone-top">
+                    <span>9:41</span>
+                    <span>● ● ●</span>
+                </div>
+
+                <div class="phone-brand">
+                    <div class="phone-brand-mark">+</div>
+                    HealthConnect PH
+                </div>
+
+                <div style="height:17px"></div>
+
+                <div class="phone-greeting">
+                    YOUR HEALTH, CONNECTED
+                </div>
+
+                <div class="phone-title">
+                    Your community<br>
+                    health guide.
+                </div>
+
+                <div class="phone-search">
+                    Search health topics...
+                </div>
+
+                <div class="phone-emergency">
+                    <small>NEED HELP?</small>
+                    <strong>Emergency Help</strong>
+                    <span>Find important health resources</span>
+                </div>
+
+                <div class="phone-section-title">
+                    Explore Health
+                </div>
+
+                <div class="phone-tiles">
+                    <div class="phone-tile">
+                        <span>♡</span>
+                        Health Guide
+                    </div>
+
+                    <div class="phone-tile">
+                        <span>✚</span>
+                        Medicines
+                    </div>
+
+                    <div class="phone-tile">
+                        <span>🌿</span>
+                        Herbal Guide
+                    </div>
+
+                    <div class="phone-tile">
+                        <span>⌖</span>
+                        Nearby Care
+                    </div>
+                </div>
+
+                <div class="phone-bottom">
+                    <span class="active">Home</span>
+                    <span>Health</span>
+                    <span>Nearby</span>
+                    <span>Profile</span>
+                </div>
+
+            </div>
+
+            <!-- FLOATING CARDS -->
+
+            <div class="floating-card top">
+                <div class="float-icon">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="2"
+                         stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3v18M3 12h18"/>
+                    </svg>
+                </div>
+                <strong>Health resources</strong>
+                <small>All in one place</small>
+            </div>
+
+            <div class="floating-card bottom">
+                <div class="float-icon">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="2"
+                         stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 8h14M5 12h14M5 16h14"/>
+                    </svg>
+                </div>
+                <strong>Available offline</strong>
+                <small>Access saved information</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TRUST STRIP -->
+
+<section class="trust-strip">
+    <div class="container trust-content">
+
+        <div class="trust-item">
+            <svg viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
+            </svg>
+            Health Information
+        </div>
+
+        <div class="trust-item">
+            <svg viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10h18M5 10V6h14v4M5 10v10h14V10"/>
+            </svg>
+            Healthcare Directory
+        </div>
+
+        <div class="trust-item">
+            <svg viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3v18M3 12h18"/>
+            </svg>
+            Community Health
+        </div>
+
+    </div>
+</section>
+
+<!-- FEATURES -->
+
+<section class="features-section" id="features">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="section-label">
+                EXPLORE HEALTHCONNECT PH
+            </div>
+
+            <h2>
+                Everything you need<br>
+                for better health awareness.
+            </h2>
+
+            <p>
+                Explore useful health resources and
+                convenient tools designed to support
+                your everyday wellness.
+            </p>
+
+        </div>
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.8"
+                         stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 21s8-4 8-11V5l-8-3-8 3v5c0 7 8 11 8 11z"/>
+                    <path d="M9 12h6M12 9v6"/>
+                    </svg>
+                </div>
+                <h3>Health Guide</h3>
+                <p>
+                    Learn about common illnesses,
+                    symptoms, prevention, and basic care.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.8"
+                         stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M8 3h8v18H8z"/>
+                    <path d="M10 7h4M10 11h4M10 15h4"/>
+                    </svg>
+                </div>
+                <h3>Medicine Directory</h3>
+                <p>
+                    Explore medicine information,
+                    common uses, and available price details.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.8"
+                         stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 21C5 17 4 11 7 6c2-3 5-3 5-3s3 0 5 3c3 5 2 11-5 15z"/>
+                    <path d="M12 21V9M12 14l-4-3M12 12l4-3"/>
+                    </svg>
+                </div>
+                <h3>Herbal Guide</h3>
+                <p>
+                    Discover medicinal plants,
+                    traditional uses, and important precautions.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.8"
+                         stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/>
+                    <circle cx="12" cy="10" r="2.5"/>
+                    </svg>
+                </div>
+                <h3>Nearby Healthcare</h3>
+                <p>
+                    Find healthcare facilities and
+                    discover services near your community.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.8"
+                         stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
+                    <path d="M12 8v8M8 12h8"/>
+                    </svg>
+                </div>
+                <h3>Emergency Help</h3>
+                <p>
+                    Access emergency information
+                    and helpful contact resources.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.8"
+                         stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9"/>
+                    <path d="M12 7v5l3 2"/>
+                    </svg>
+                </div>
+                <h3>Wellness Tools</h3>
+                <p>
+                    Track daily habits, save useful
+                    information, and learn through quizzes.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- OFFLINE ACCESS -->
+
+<section class="offline-section" id="about">
+
+    <div class="container">
+
+        <div class="offline-panel">
+
+            <div class="offline-content">
+
+                <div class="section-label">
+                    HEALTHCARE WITH CONVENIENCE
+                </div>
+
+                <h2>
+                    Your health guide,<br>
+                    even without internet.
+                </h2>
+
+                <p>
+                    HealthConnect PH includes offline access
+                    to available saved health information,
+                    helping you stay informed when your
+                    connection is limited.
+                </p>
+
+            </div>
+
+            <div class="offline-visual">
+
+                <div class="offline-circle">
+                    <svg viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.5"
+                         stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 10.5a11 11 0 0 1 14 0"/>
+                    <path d="M8.5 14a5.5 5.5 0 0 1 7 0"/>
+                    <path d="M12 18h.01"/>
+                    <path d="M3 3l18 18"/>
+                    </svg>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- DOWNLOAD -->
+
+<section class="download-section" id="download">
+
+    <div class="container">
+
+        <div class="download-box">
+
+            <div class="section-label">
+                GET STARTED
+            </div>
+
+            <h2>
+                Take your health<br>
+                guide with you.
+            </h2>
+
+            <p>
+                Download HealthConnect PH and explore
+                health information, healthcare resources,
+                and wellness tools in one convenient app.
+            </p>
+
+            <a class="primary-button"
+               href="https://drive.google.com/uc?export=download&id=1Svxr1-ccTPkA3Wkp3RxvtzMrslgWcfgA">
+
+                <svg viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <path d="m7 10 5 5 5-5"/>
+                <path d="M12 15V3"/>
+                </svg>
+
+                Download HealthConnect PH
+            </a>
+
+            <div class="download-caption">
+                Android APK · Install on your Android device
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container footer-content">
+
+        <div class="footer-brand">
+
+            <div class="brand-icon">
+                <svg viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2.8"
+                     stroke-linecap="round">
+                <path d="M12 4v16M4 12h16"/>
+                </svg>
+            </div>
+
+            <div class="brand-name">
+                HealthConnect <span>PH</span>
+            </div>
+
+        </div>
+
+        <div class="footer-copy">
+            Your health, connected.<br>
+            © 2026 HealthConnect PH
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
